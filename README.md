@@ -4,7 +4,6 @@
 
 * [Resume](https://github.com/aanyakamath/aanyakamath.github.io/blob/main/resume/Resume%20(1).pdf)
 * [Code](https://www.github.com/aanyakamath)
-* [Personal Statement](https://aanyakamath.github.io/personal_statement.pdf)
 
 ## Publications
 
@@ -13,7 +12,7 @@
 This paper surveys surveys the different genetic variants that affect risk for Alzheimer’s Disease, discusses the prevalence of each risk factor, and their effect on Alzheimer’s Disease pathology.
 
 * "Potential AD Pathogenic Protein Domains in PSEN1 Isoforms", [https://aanyakamath.github.io/papers/potential_ad_pathogenic_protein.pdf]
-* Accepted for Publication in the National High School Journal of Science, Expected Publication: August 2026
+* Accepted for Publication in the National High School Journal of Science, Expected Publication: November 2026
 
 This research work identified a potentially pathogenic protein domain encoded in several mRNA transcripts of the PSEN1 gene that could increase risk for Alzheimer’s Disease. I used biopython, STAR, and IGV for this research. 
 
