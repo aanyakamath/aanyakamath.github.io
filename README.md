@@ -2,7 +2,7 @@
 
 ## About me
 
-* [Resume](https://github.com/aanyakamath/aanyakamath.github.io/blob/main/resume/Resume%20(1).pdf)
+* [Resume](https://github.com/aanyakamath/aanyakamath.github.io/blob/main/resume/resume.pdf)
 * [Code](https://www.github.com/aanyakamath)
 
 ## Publications
